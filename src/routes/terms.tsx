@@ -29,11 +29,11 @@ export const Route = createFileRoute("/terms")({
       { property: "og:description", content: pageDescription },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${siteConfig.siteUrl}/terms` },
-      { property: "og:image", content: `${siteConfig.siteUrl}/images/og-doctor.jpg` },
+      { property: "og:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
       { property: "twitter:card", content: "summary_large_image" },
       { property: "twitter:title", content: pageTitle },
       { property: "twitter:description", content: pageDescription },
-      { property: "twitter:image", content: `${siteConfig.siteUrl}/images/og-doctor.jpg` },
+      { property: "twitter:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
     ],
     links: [{ rel: "canonical", href: `${siteConfig.siteUrl}/terms` }],
     scripts: [

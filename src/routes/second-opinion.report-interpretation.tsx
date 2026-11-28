@@ -39,11 +39,11 @@ export const Route = createFileRoute("/second-opinion/report-interpretation")({
       { property: "og:description", content: pageDescription },
       { property: "og:type", content: "article" },
       { property: "og:url", content: pageUrl },
-      { property: "og:image", content: `${siteConfig.siteUrl}/images/doctor-portrait.png` },
+      { property: "og:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
       { property: "twitter:card", content: "summary_large_image" },
       { property: "twitter:title", content: pageTitle },
       { property: "twitter:description", content: pageDescription },
-      { property: "twitter:image", content: `${siteConfig.siteUrl}/images/doctor-portrait.png` },
+      { property: "twitter:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
     ],
     links: [{ rel: "canonical", href: pageUrl }],
     scripts: [

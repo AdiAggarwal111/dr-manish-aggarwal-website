@@ -63,7 +63,7 @@ export const Route = createFileRoute("/facility")({
           name: `${siteConfig.hospital} | Interventional Cardiology`,
           description: pageDescription,
           url: `${siteConfig.siteUrl}/facility`,
-          image: `${siteConfig.siteUrl}/images/doctor-portrait.png`,
+          image: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg`,
           telephone: siteConfig.phone,
           priceRange: "$$$",
           paymentAccepted: [

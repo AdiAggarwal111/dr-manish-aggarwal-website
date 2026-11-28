@@ -70,7 +70,7 @@ export const Route = createFileRoute("/locations/$slug")({
         description: `Comprehensive interventional cardiology and structural heart care for ${l.name} by ${siteConfig.name} at ${siteConfig.hospital}, Indirapuram.`,
         telephone: siteConfig.phone,
         url,
-        image: `${siteConfig.siteUrl}/images/doctor-portrait.png`,
+        image: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg`,
         priceRange: "$$$",
         currenciesAccepted: "INR",
         paymentAccepted: [
@@ -201,11 +201,11 @@ export const Route = createFileRoute("/locations/$slug")({
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
         { property: "og:url", content: url },
-        { property: "og:image", content: `${siteConfig.siteUrl}/images/og-doctor.jpg` },
+        { property: "og:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
         { property: "twitter:card", content: "summary_large_image" },
         { property: "twitter:title", content: title },
         { property: "twitter:description", content: description },
-        { property: "twitter:image", content: `${siteConfig.siteUrl}/images/og-doctor.jpg` },
+        { property: "twitter:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
       ],
       links: [{ rel: "canonical", href: url }],
       scripts: schemas.map((schema) => ({

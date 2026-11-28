@@ -63,9 +63,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
       { name: "theme-color", content: "#dce9fa" },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
+      { name: "thumbnail", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
+      { property: "og:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
+      { property: "og:image:secure_url", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "800" },
+      { property: "og:image:height", content: "800" },
+      { property: "twitter:image", content: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
+      { rel: "image_src", href: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg` },
       {
         rel: "preload",
         href: "/fonts/inter-normal.woff2",
