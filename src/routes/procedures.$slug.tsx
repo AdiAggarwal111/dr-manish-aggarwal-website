@@ -208,6 +208,138 @@ const PROCEDURE_TOPIC_MESH: Record<string, TopicMeshItem> = {
     costHighlight:
       "Outpatient diagnostic coronary angiography and non-invasive stress testing covered under preventive checkup panels.",
   },
+  "angioplasty-in-delhi": {
+    conditionSlug: "heart-attack-stemi-nstemi",
+    conditionName: "Acute Heart Attack & Coronary Artery Disease",
+    conditionBadge: "Emergency Triage",
+    conditionSummary:
+      "Rapid transradial angioplasty and stenting for Delhi patients via the signal-free Delhi-Meerut Expressway.",
+    costSlug: "angioplasty-cost-delhi-ncr",
+    costName: "Angioplasty Cost & NPPA Stent Ceiling Guide",
+    costRange: "₹1,40,000 – ₹2,80,000",
+    costHighlight: "100% Cashless CGHS, ECHS & All Corporate TPAs. NPPA-capped drug-eluting stents.",
+  },
+  "angioplasty-in-noida": {
+    conditionSlug: "heart-attack-stemi-nstemi",
+    conditionName: "Coronary Artery Disease & Acute Stenting",
+    conditionBadge: "Emergency Triage",
+    conditionSummary:
+      "24/7 Primary PCI and complex stenting for Noida Sector 62, 63 & Gaur City patients just 8 minutes away.",
+    costSlug: "angioplasty-cost-delhi-ncr",
+    costName: "Angioplasty Package & Stent Pricing Guide",
+    costRange: "₹1,40,000 – ₹2,80,000",
+    costHighlight: "Zero-delay cashless admission for all corporate insurance and government panels.",
+  },
+  "angioplasty-in-ghaziabad": {
+    conditionSlug: "heart-attack-stemi-nstemi",
+    conditionName: "Coronary Plaque & Heart Blockage Stenting",
+    conditionBadge: "Cath Lab Suite",
+    conditionSummary:
+      "Director-led transradial stenting at Yashoda Medicity Indirapuram with 28+ years of clinical mastery.",
+    costSlug: "angioplasty-cost-delhi-ncr",
+    costName: "Angioplasty Cost Breakdown & DES Pricing",
+    costRange: "₹1,40,000 – ₹2,80,000",
+    costHighlight: "Cashless CGHS, ECHS & Ayushman/TPA empanelled with NPPA price protection.",
+  },
+  "angiography-in-delhi": {
+    conditionSlug: "coronary-artery-disease-calcification",
+    conditionName: "Diagnostic Coronary Artery Assessment",
+    conditionBadge: "Radial Daycare",
+    conditionSummary:
+      "3-hour discharge wrist angiography for Delhi patients with immediate digital video CD reporting.",
+    costSlug: "coronary-angiography-cost-delhi-ncr",
+    costName: "Daycare Angiography Package Pricing",
+    costRange: "₹11,500 – ₹16,500",
+    costHighlight: "100% Cashless diagnostic evaluation with radial wrist access protocol.",
+  },
+  "angiography-in-noida": {
+    conditionSlug: "coronary-artery-disease-calcification",
+    conditionName: "Diagnostic Coronary Artery Assessment",
+    conditionBadge: "Radial Daycare",
+    conditionSummary:
+      "Same-day transradial angiography just 8 minutes from Sector 62 Noida. Walk in 2 hours.",
+    costSlug: "coronary-angiography-cost-delhi-ncr",
+    costName: "Daycare Angiography Package Pricing",
+    costRange: "₹11,500 – ₹16,500",
+    costHighlight: "100% Cashless diagnostic evaluation with radial wrist access protocol.",
+  },
+  "angiography-in-ghaziabad": {
+    conditionSlug: "coronary-artery-disease-calcification",
+    conditionName: "Diagnostic Coronary Artery Assessment",
+    conditionBadge: "Radial Daycare",
+    conditionSummary:
+      "Flagship daycare radial angiography desk at Yashoda Medicity Indirapuram. Same-day discharge.",
+    costSlug: "coronary-angiography-cost-delhi-ncr",
+    costName: "Daycare Angiography Package Pricing",
+    costRange: "₹11,500 – ₹16,500",
+    costHighlight: "100% Cashless diagnostic evaluation with radial wrist access protocol.",
+  },
+  "tavr-in-delhi": {
+    conditionSlug: "severe-aortic-stenosis",
+    conditionName: "Severe Aortic Stenosis & Valvular Disease",
+    conditionBadge: "Structural Heart",
+    conditionSummary:
+      "Minimally invasive transcatheter aortic valve replacement for Delhi seniors without open-heart surgery.",
+    costSlug: "tavi-tavr-cost-india",
+    costName: "TAVI / TAVR Procedure Cost & Package Guide",
+    costRange: "₹18,00,000 – ₹26,00,000",
+    costHighlight: "Cashless CGHS & Corporate TPA coverage with 48-hour hospital discharge.",
+  },
+  "tavr-in-noida": {
+    conditionSlug: "severe-aortic-stenosis",
+    conditionName: "Severe Aortic Stenosis & Valvular Disease",
+    conditionBadge: "Structural Heart",
+    conditionSummary:
+      "Pin-hole valve replacement for elderly Noida residents. European-fellowship certified valve operator.",
+    costSlug: "tavi-tavr-cost-india",
+    costName: "TAVI / TAVR Procedure Cost & Package Guide",
+    costRange: "₹18,00,000 – ₹26,00,000",
+    costHighlight: "Cashless CGHS & Corporate TPA coverage with 48-hour hospital discharge.",
+  },
+  "tavr-in-ghaziabad": {
+    conditionSlug: "severe-aortic-stenosis",
+    conditionName: "Severe Aortic Stenosis & Valvular Disease",
+    conditionBadge: "Structural Heart",
+    conditionSummary:
+      "Western UP's premier TAVR / TAVI center at Yashoda Medicity Indirapuram under Dr. Manish Aggarwal.",
+    costSlug: "tavi-tavr-cost-india",
+    costName: "TAVI / TAVR Procedure Cost & Package Guide",
+    costRange: "₹18,00,000 – ₹26,00,000",
+    costHighlight: "Cashless CGHS & Corporate TPA coverage with 48-hour hospital discharge.",
+  },
+  "pacemaker-in-delhi": {
+    conditionSlug: "heart-block-bradycardia-conduction",
+    conditionName: "Complete Heart Block & Severe Bradycardia",
+    conditionBadge: "Electrophysiology",
+    conditionSummary:
+      "Physiological conduction pacing (LBBAP) and dual-chamber pacemaker implantation for Delhi patients.",
+    costSlug: "pacemaker-cost-delhi-ncr",
+    costName: "Pacemaker Implantation Cost & Device Guide",
+    costRange: "₹1,25,000 – ₹4,50,000",
+    costHighlight: "US FDA approved devices with 10–14 year battery longevity. 100% Cashless CGHS & TPA.",
+  },
+  "pacemaker-in-noida": {
+    conditionSlug: "heart-block-bradycardia-conduction",
+    conditionName: "Complete Heart Block & Severe Bradycardia",
+    conditionBadge: "Electrophysiology",
+    conditionSummary:
+      "Emergency temporary and permanent pacemaker implantation just 8 minutes from Sector 62 Noida.",
+    costSlug: "pacemaker-cost-delhi-ncr",
+    costName: "Pacemaker Implantation Cost & Device Guide",
+    costRange: "₹1,25,000 – ₹4,50,000",
+    costHighlight: "US FDA approved devices with 10–14 year battery longevity. 100% Cashless CGHS & TPA.",
+  },
+  "pacemaker-in-ghaziabad": {
+    conditionSlug: "heart-block-bradycardia-conduction",
+    conditionName: "Complete Heart Block & Severe Bradycardia",
+    conditionBadge: "Electrophysiology",
+    conditionSummary:
+      "Director-led cardiac rhythm care and leadless / dual-chamber pacemaker surgery at Yashoda Medicity.",
+    costSlug: "pacemaker-cost-delhi-ncr",
+    costName: "Pacemaker Implantation Cost & Device Guide",
+    costRange: "₹1,25,000 – ₹4,50,000",
+    costHighlight: "US FDA approved devices with 10–14 year battery longevity. 100% Cashless CGHS & TPA.",
+  },
 };
 
 const PROCEDURE_SLUG_REDIRECTS: Record<string, string> = {
@@ -221,6 +353,12 @@ const PROCEDURE_SLUG_REDIRECTS: Record<string, string> = {
   "pacemaker-icd-crt": "pacemakers",
   "cardiac-imaging-physiology": "intravascular-imaging",
   "second-opinion-cath-review": "second-opinion",
+  "tavi-in-delhi": "tavr-in-delhi",
+  "tavi-in-noida": "tavr-in-noida",
+  "tavi-in-ghaziabad": "tavr-in-ghaziabad",
+  "pacemakers-in-delhi": "pacemaker-in-delhi",
+  "pacemakers-in-noida": "pacemaker-in-noida",
+  "pacemakers-in-ghaziabad": "pacemaker-in-ghaziabad",
 };
 
 export const Route = createFileRoute("/procedures/$slug")({

@@ -1,3 +1,5 @@
+import { cityProcedures } from "./city-procedures";
+
 export type ProcedureHighlight = {
   label: string;
   value: string;
@@ -878,5 +880,5 @@ export const procedures: Procedure[] = [
     keywords:
       "IVUS angioplasty Delhi NCR, OCT guided stenting Indirapuram, intravascular ultrasound Ghaziabad, optical coherence tomography Noida, precision coronary angioplasty, Dr Manish Aggarwal imaging PCI",
   },
-
+  ...cityProcedures,
 ];
