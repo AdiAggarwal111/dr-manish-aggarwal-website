@@ -37,7 +37,7 @@ export type Procedure = {
 export const procedures: Procedure[] = [
   {
     slug: "coronary-angiography",
-    title: "Coronary Angiography (CAG)",
+    title: "Angiography (Radial CAG)",
     tagline: "Radial Pinhole Angiogram · Zero-Stitch Daycare Protocol",
     desc: "Gold-standard diagnostic cardiac catheterization to detect heart blockages. Performed via pinhole wrist puncture (transradial) under local anesthesia with same-day discharge in 2 to 4 hours.",
     focus: "Pinhole Radial Access · 100% Diagnostic Accuracy · Same-Day Daycare Discharge",
@@ -369,7 +369,7 @@ export const procedures: Procedure[] = [
   },
   {
     slug: "complex-coronary",
-    title: "Complex Coronary Interventions (CHIP & CTO)",
+    title: "Complex Angioplasty & CTO Interventions",
     tagline: "CTO Crossing & Diamond-Tipped Rotablation for Calcified Arteries",
     desc: "Advanced percutaneous techniques for 100% chronically occluded arteries and calcified, rock-hard vessels turned away elsewhere. High-risk PCI avoiding median sternotomy.",
     focus: "Chronic Total Occlusion (CTO) · Rotational Atherectomy · High-Risk PCI (CHIP)",

@@ -230,7 +230,7 @@ export const SiteFooter = memo(function SiteFooter() {
               <span>Procedures</span>
             </h3>
             <ul className="space-y-1.5 text-xs text-slate-400">
-              {procedures.map((p) => (
+              {procedures.slice(0, 10).map((p) => (
                 <li key={p.slug}>
                   <Link
                     to="/procedures/$slug"
@@ -468,6 +468,55 @@ export const SiteFooter = memo(function SiteFooter() {
                 </span>
               </Link>
             ))}
+          </div>
+
+          {/* Procedure Centers by Region */}
+          <div className="mt-6 pt-6 border-t border-white/5">
+            <span className="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-3">
+              Cardiac Interventions by City (Delhi · Noida · Ghaziabad)
+            </span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+              <div className="rounded-lg border border-white/5 bg-white/[0.02] p-2.5">
+                <span className="font-semibold text-slate-200 block mb-1.5">Angioplasty</span>
+                <div className="flex flex-wrap gap-x-2 gap-y-1 text-slate-400">
+                  <Link to="/procedures/$slug" params={{ slug: "angioplasty-in-delhi" }} className="hover:text-blue-300 transition">Delhi</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "angioplasty-in-noida" }} className="hover:text-blue-300 transition">Noida</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "angioplasty-in-ghaziabad" }} className="hover:text-blue-300 transition">Ghaziabad</Link>
+                </div>
+              </div>
+              <div className="rounded-lg border border-white/5 bg-white/[0.02] p-2.5">
+                <span className="font-semibold text-slate-200 block mb-1.5">Angiography (Radial)</span>
+                <div className="flex flex-wrap gap-x-2 gap-y-1 text-slate-400">
+                  <Link to="/procedures/$slug" params={{ slug: "angiography-in-delhi" }} className="hover:text-blue-300 transition">Delhi</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "angiography-in-noida" }} className="hover:text-blue-300 transition">Noida</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "angiography-in-ghaziabad" }} className="hover:text-blue-300 transition">Ghaziabad</Link>
+                </div>
+              </div>
+              <div className="rounded-lg border border-white/5 bg-white/[0.02] p-2.5">
+                <span className="font-semibold text-slate-200 block mb-1.5">TAVI / TAVR</span>
+                <div className="flex flex-wrap gap-x-2 gap-y-1 text-slate-400">
+                  <Link to="/procedures/$slug" params={{ slug: "tavr-in-delhi" }} className="hover:text-blue-300 transition">Delhi</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "tavr-in-noida" }} className="hover:text-blue-300 transition">Noida</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "tavr-in-ghaziabad" }} className="hover:text-blue-300 transition">Ghaziabad</Link>
+                </div>
+              </div>
+              <div className="rounded-lg border border-white/5 bg-white/[0.02] p-2.5">
+                <span className="font-semibold text-slate-200 block mb-1.5">Pacemaker</span>
+                <div className="flex flex-wrap gap-x-2 gap-y-1 text-slate-400">
+                  <Link to="/procedures/$slug" params={{ slug: "pacemaker-in-delhi" }} className="hover:text-blue-300 transition">Delhi</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "pacemaker-in-noida" }} className="hover:text-blue-300 transition">Noida</Link>
+                  <span>·</span>
+                  <Link to="/procedures/$slug" params={{ slug: "pacemaker-in-ghaziabad" }} className="hover:text-blue-300 transition">Ghaziabad</Link>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

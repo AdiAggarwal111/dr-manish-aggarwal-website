@@ -394,6 +394,128 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- High-Intent Procedure x City Landing Pages (Delhi, Noida, Ghaziabad) -->
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/angioplasty-in-delhi</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Angioplasty in Delhi — Transradial Pinhole Stenting</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/angioplasty-in-noida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Angioplasty in Noida — Primary PCI &amp; Complex Stenting</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/angioplasty-in-ghaziabad</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Angioplasty in Ghaziabad — Zero Groin Cut Wrist Stenting</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/angiography-in-delhi</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Angiography in Delhi — Same-Day Radial CAG</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/angiography-in-noida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Angiography in Noida — Radial Daycare Coronary Test</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/angiography-in-ghaziabad</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Angiography in Ghaziabad — 2-Hour Radial Cath Lab Protocol</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/tavr-in-delhi</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>TAVI / TAVR in Delhi — Non-Surgical Aortic Valve Replacement</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/tavr-in-noida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>TAVI / TAVR in Noida — Non-Surgical Valve Implant</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/tavr-in-ghaziabad</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>TAVI / TAVR in Ghaziabad — Structural Heart Specialist</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/pacemaker-in-delhi</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Pacemaker Implantation in Delhi — Leadless &amp; Dual-Chamber Pacemaker</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/pacemaker-in-noida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Pacemaker Implantation in Noida — Heart Block &amp; Bradycardia Care</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/procedures/pacemaker-in-ghaziabad</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/cath-lab-suite.jpg</image:loc>
+      <image:title>Pacemaker Implantation in Ghaziabad — MRI-Safe Pacemakers</image:title>
+    </image:image>
+  </url>
+
   <!-- Complete Regional Coverage & Neighborhood Micro-Market Pages (25 Locations) -->
   <url>
     <loc>https://drmanishaggarwal.in/locations/indirapuram</loc>

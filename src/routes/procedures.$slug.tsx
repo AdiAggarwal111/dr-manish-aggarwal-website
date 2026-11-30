@@ -377,10 +377,11 @@ export const Route = createFileRoute("/procedures/$slug")({
     if (!proc) throw notFound();
     return { proc };
   },
-  head: ({ loaderData }) => {
-    const p = loaderData?.proc;
+  head: ({ loaderData, params }) => {
+    const p = loaderData?.proc || procedures.find((item) => item.slug === params?.slug);
     if (!p) return { meta: [{ title: `Procedure | ${siteConfig.name}` }] };
     const shortNames: Record<string, string> = {
+      "coronary-angiography": "Angiography",
       tavi: "TAVR / TAVI",
       "tavi-tavr": "TAVR / TAVI",
       mitraclip: "MitraClip (TEER)",
