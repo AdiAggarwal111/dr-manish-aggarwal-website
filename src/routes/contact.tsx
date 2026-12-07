@@ -13,7 +13,7 @@ export const Route = createFileRoute("/contact")({
       { name: "description", content: pageDescription },
       {
         name: "keywords",
-        content: `book cardiologist appointment Indirapuram, Dr Manish Aggarwal contact, Yashoda Medicity cardiologist phone, heart doctor Ghaziabad OPD`,
+        content: `book cardiologist appointment Indirapuram, Dr Manish Aggarwal contact, Yashoda Medicity cardiologist phone, book OPD consultation Dr Manish Aggarwal`,
       },
       { property: "og:title", content: pageTitle },
       { property: "og:description", content: pageDescription },
@@ -58,10 +58,10 @@ export const Route = createFileRoute("/contact")({
           url: `${siteConfig.siteUrl}/contact`,
           mainEntity: {
             "@type": "MedicalClinic",
-            "@id": `${siteConfig.siteUrl}/#clinic`,
+            "@id": `${siteConfig.siteUrl}/contact#clinic`,
             name: `${siteConfig.hospital} | Interventional Cardiology Division`,
             url: `${siteConfig.siteUrl}/contact`,
-            image: `${siteConfig.siteUrl}/images/yashoda-medicity-hero.jpg`,
+            image: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg`,
             telephone: siteConfig.phone,
             priceRange: "$$$",
             currenciesAccepted: "INR",
@@ -160,7 +160,7 @@ function ContactPage() {
       </section>
 
       {/* Interactive Location Map & Strategic High-Intent FAQs */}
-      <LocationFaqSection />
+      <LocationFaqSection includeSchema={false} />
     </>
   );
 }

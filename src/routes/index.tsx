@@ -60,6 +60,31 @@ export const Route = createFileRoute("/")({
         imageSizes: "(max-width: 640px) 340px, (max-width: 1024px) 520px, 600px",
       },
     ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": `${siteConfig.siteUrl}/#webpage`,
+          url: `${siteConfig.siteUrl}/`,
+          name: siteConfig.meta.defaultTitle,
+          description: siteConfig.meta.defaultDescription,
+          primaryImageOfPage: {
+            "@type": "ImageObject",
+            "@id": `${siteConfig.siteUrl}/#primaryimage`,
+            url: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg`,
+            contentUrl: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg`,
+            caption: "Dr. Manish Aggarwal - Best Cardiologist in Ghaziabad",
+            width: 800,
+            height: 800,
+          },
+          about: {
+            "@id": `${siteConfig.siteUrl}/#physician`,
+          },
+        }),
+      },
+    ],
   }),
   component: HomePage,
 });

@@ -169,6 +169,18 @@
     linear-gradient(to right, var(--hero-sky-left), var(--hero-sky-right));
 }
 
+/* Decorative hospital exterior backdrop rendered via CSS so Dr. Manish's portrait remains the first DOM image */
+.hero-hospital-bg {
+  background-image: url("/images/yashoda-medicity-hero.jpg");
+  background-image: image-set(
+    url("/images/yashoda-medicity-hero.avif") type("image/avif"),
+    url("/images/yashoda-medicity-hero.webp") type("image/webp"),
+    url("/images/yashoda-medicity-hero.jpg") type("image/jpeg")
+  );
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
 /* Clean editorial typography: never breaks words across lines */
 @utility text-justify-docs {
   text-align: left;

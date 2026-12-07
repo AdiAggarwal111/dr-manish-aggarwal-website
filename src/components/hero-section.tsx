@@ -38,30 +38,9 @@ export const HeroSection = memo(function HeroSection() {
       className="relative -mt-[calc(env(safe-area-inset-top,0px)+76px)] overflow-hidden pt-[calc(env(safe-area-inset-top,0px)+88px)] sm:-mt-[88px] sm:pt-[104px] md:-mt-[84px] md:pt-[104px] md:min-h-[100dvh] bg-gradient-to-r from-[#dce9fa] to-[#bcd3eb]"
       aria-label="Introduction"
     >
-      {/* High-resolution Yashoda Medicity exterior background extending to top viewport edge */}
+      {/* Decorative Yashoda Medicity exterior background rendered via CSS so Dr. Manish's portrait is primary */}
       <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
-        <picture>
-          <source
-            type="image/avif"
-            srcSet="/images/yashoda-medicity-hero-480.avif 480w, /images/yashoda-medicity-hero-640.avif 640w, /images/yashoda-medicity-hero.avif 1024w"
-            sizes="(max-width: 640px) 480px, (max-width: 1024px) 640px, 100vw"
-          />
-          <source
-            type="image/webp"
-            srcSet="/images/yashoda-medicity-hero-480.webp 480w, /images/yashoda-medicity-hero-640.webp 640w, /images/yashoda-medicity-hero.webp 1024w"
-            sizes="(max-width: 640px) 480px, (max-width: 1024px) 640px, 100vw"
-          />
-          <img
-            src="/images/yashoda-medicity-hero.jpg"
-            alt="Yashoda Medicity quaternary care hospital campus exterior in Indirapuram, Delhi NCR"
-            width={1024}
-            height={571}
-            loading="eager"
-            fetchPriority="low"
-            decoding="async"
-            className="h-full w-full object-cover object-[center_top] sm:object-[center_35%] md:object-[center_20%]"
-          />
-        </picture>
+        <div className="hero-hospital-bg h-full w-full bg-[position:center_top] sm:bg-[position:center_35%] md:bg-[position:center_20%]" />
       </div>
 
       {/* Uniform wash overlay across the entire canvas: ensures even, balanced background clarity from left to right */}
@@ -94,7 +73,7 @@ export const HeroSection = memo(function HeroSection() {
               style={{ textShadow: "0 1px 2px rgba(0,0,0,0.08)" }}
             >
               <span className="sr-only">
-                {siteConfig.name} — Interventional Cardiologist, Yashoda Medicity:{" "}
+                {siteConfig.name} — Best Cardiologist in Ghaziabad (Indirapuram, {siteConfig.hospital}):{" "}
               </span>
               <span className="block whitespace-nowrap">A Lifetime Dedicated</span>
               <span className="block whitespace-nowrap">
@@ -106,10 +85,10 @@ export const HeroSection = memo(function HeroSection() {
               className="relative mx-auto mt-1.5 max-w-[460px] text-sm font-normal leading-relaxed text-[#111827] sm:mt-4 sm:text-[15px] md:mx-0 md:text-[17px] md:leading-[1.6] [text-wrap:balance] text-balance lg:mb-7"
               style={{ textShadow: "0 1px 2px rgba(0,0,0,0.06)" }}
             >
-              {siteConfig.name} · Interventional Cardiologist &amp; Structural Heart Specialist. A
+              {siteConfig.name} · Senior Interventional Cardiologist in Indirapuram, Ghaziabad. A
               lifetime dedicated to advanced cardiac care, with {siteConfig.experienceYears} years
               of clinical experience and {siteConfig.proceduresCount} successful cardiac procedures
-              across Delhi NCR.
+              at {siteConfig.hospital}, Ghaziabad &amp; Delhi NCR.
             </p>
 
             {/* Primary Action buttons: shifted upward on mobile to sit above the Yashoda Medicity building sign */}

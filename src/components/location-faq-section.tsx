@@ -9,6 +9,12 @@ interface FAQItem {
 
 const FAQS: readonly FAQItem[] = [
   {
+    category: "Clinic & Ghaziabad OPD",
+    question: "Where does Dr. Manish Aggarwal practice as a Cardiologist in Ghaziabad?",
+    answer:
+      "Dr. Manish Aggarwal is the Director & Department Head of Interventional Cardiology at Yashoda Medicity, Indirapuram, Ghaziabad (UP 201014). Widely consulted as a leading Cardiologist in Ghaziabad, he treats patients from Indirapuram, Vaishali, Vasundhara, Kaushambi, Sahibabad, Crossings Republik, and Raj Nagar Extension for coronary angiography, complex angioplasty, pacemakers, and TAVR/TAVI (OPD Mon–Sat, 10 AM – 6 PM; 24/7 emergency cardiac care).",
+  },
+  {
     category: "Emergency & Consultation",
     question:
       "How can I book an urgent consultation or emergency admission with Dr. Manish Aggarwal at Yashoda Medicity?",
@@ -65,13 +71,17 @@ const TRANSIT_CORRIDORS = [
   },
 ] as const;
 
-export const LocationFaqSection = memo(function LocationFaqSection() {
+export const LocationFaqSection = memo(function LocationFaqSection({
+  includeSchema = true,
+}: {
+  includeSchema?: boolean;
+}) {
   const localClinicSchema = {
     "@context": "https://schema.org",
     "@type": ["MedicalClinic", "LocalBusiness"],
     "@id": `${siteConfig.siteUrl}/#clinic`,
     name: `Dr. Manish Aggarwal | Interventional Cardiology Suite at ${siteConfig.hospital}`,
-    image: `${siteConfig.siteUrl}/images/yashoda-medicity-hero.jpg`,
+    image: `${siteConfig.siteUrl}/images/doctor-thumbnail.jpg`,
     url: siteConfig.siteUrl,
     hasMap: siteConfig.googleMapsUrl,
     sameAs: [
@@ -146,14 +156,18 @@ export const LocationFaqSection = memo(function LocationFaqSection() {
       className="bg-background px-6 py-20 md:px-12 md:py-28 border-t border-border/80"
     >
       {/* Schema Injection for Local SEO & Rich Results */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localClinicSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      {includeSchema && (
+        <>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(localClinicSchema) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+        </>
+      )}
 
       <div className="mx-auto max-w-[1360px] space-y-24">
         {/* ========================================================================= */}

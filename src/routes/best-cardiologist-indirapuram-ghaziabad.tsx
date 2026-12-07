@@ -22,8 +22,8 @@ import { siteConfig } from "@/data/site-config";
 import { PageHeroHeader } from "@/components/page-hero-header";
 import { AppointmentSection } from "@/components/appointment-form";
 
-const pageTitle = `Best Cardiologist in Indirapuram & Ghaziabad · Dr Manish Aggarwal`;
-const pageDescription = `Consult Dr. Manish Aggarwal, Director of Cardiology at Yashoda Medicity, Indirapuram, Ghaziabad. 28+ yrs exp, 400+ reviews. 24/7 Helpline: +91 93481 31276.`;
+const pageTitle = `Choosing a Cardiologist in Ghaziabad & Indirapuram | 5-Point Guide`;
+const pageDescription = `5 clinical benchmarks to verify before choosing a cardiologist in Ghaziabad & Indirapuram. Procedure volume, Cath Lab imaging, FFR ethics & Dr. Manish Aggarwal's credentials.`;
 const pageUrl = `${siteConfig.siteUrl}/best-cardiologist-indirapuram-ghaziabad`;
 
 export const Route = createFileRoute("/best-cardiologist-indirapuram-ghaziabad")({
@@ -118,7 +118,7 @@ function BestCardiologistIndirapuramPage() {
         <div className="mx-auto max-w-[1400px]">
           <PageHeroHeader
             backLink={{ to: "/", label: "Back to Home" }}
-            title="Choosing the Best Cardiologist in Indirapuram & Ghaziabad"
+            title="How to Choose a Cardiologist in Ghaziabad & Indirapuram"
             subtitle={`5 Objective Clinical Benchmarks Every Family Should Verify · ${siteConfig.hospital}`}
             description="When dealing with chest pain or an abnormal heart report, paid search ads and generic review directories can be misleading. Here is how medical experts evaluate an interventional cardiologist's true skill and safety."
             badges={
