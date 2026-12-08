@@ -444,7 +444,7 @@ export const SiteFooter = memo(function SiteFooter() {
         <div className="mx-auto max-w-[1400px] px-6 py-8 md:px-12">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-              Delhi NCR &amp; Western UP Patient Catchment (25 Localities)
+              Delhi NCR &amp; Western UP Patient Catchment ({locations.length} Localities)
             </span>
             <Link
               to="/locations"

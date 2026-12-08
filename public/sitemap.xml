@@ -517,7 +517,27 @@
     </image:image>
   </url>
 
-  <!-- Complete Regional Coverage & Neighborhood Micro-Market Pages (25 Locations) -->
+  <!-- Regional Coverage & Major City Hubs (Noida, Delhi & 25 NCR Localities) -->
+  <url>
+    <loc>https://drmanishaggarwal.in/locations/noida</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/doctor-thumbnail.jpg</image:loc>
+      <image:title>Best Cardiologist in Noida — Dr. Manish Aggarwal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drmanishaggarwal.in/locations/delhi</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://drmanishaggarwal.in/images/doctor-thumbnail.jpg</image:loc>
+      <image:title>Best Cardiologist in Delhi — Dr. Manish Aggarwal</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://drmanishaggarwal.in/locations/indirapuram</loc>
     <lastmod>2026-10-22</lastmod>

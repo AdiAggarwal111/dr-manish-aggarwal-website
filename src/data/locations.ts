@@ -39,6 +39,118 @@ export function directionsUrl(landmark: string): string {
 
 export const locations: Location[] = [
   {
+    slug: "noida",
+    name: "Noida",
+    tagline: "Noida & Greater Noida West Hub",
+    positioning: "8 Mins from Noida Sector 62 & NH-24",
+    hero: "European fellowship-trained interventional cardiology just 8 minutes across the Noida–Indirapuram corridor.",
+    intro:
+      "For patients across Noida Sectors 62, 50, 18, 70–79, 121–122 and Greater Noida West (Gaur City), consulting a senior interventional cardiologist no longer means battling South Delhi traffic.",
+    transitTime: "8 to 12 Minutes from Noida Sector 62 / Sector 50 via Model Town Underpass",
+    corridor: "Signal-free Model Town Underpass, NH-9 & Elevated Corridor",
+    demographicFocus:
+      "Noida residents, IT/corporate professionals, senior citizens, and families seeking ethical second opinions & 24/7 emergency cardiac care.",
+    body: [
+      "Patients searching for the best cardiologist in Noida or an experienced cardiologist in Noida for chest pain, coronary blockages, or valve disease routinely consult Dr. Manish Aggarwal at Yashoda Medicity, Indirapuram—located directly across the Noida Sector 62 border via the Model Town underpass in under 8 minutes.",
+      "With 28+ years of clinical experience, 12,500+ catheter-based procedures, and a European Structural Heart Fellowship (Budapest), Dr. Manish Aggarwal offers Noida families quaternary cardiac care typically reserved for major metro centers. Over 99% of coronary angiographies and angioplasties are performed through a tiny pinhole wrist puncture (transradial route), letting patients walk within 2 hours without painful groin stitches.",
+      "Whether you are evaluating multi-vessel stenting vs open-heart bypass surgery (CABG), seeking Shockwave IVL or Rotablation for heavily calcified blockages, or planning non-surgical TAVR valve replacement or MRI-safe pacemaker implantation, our clinic supports 100% cashless Noida corporate mediclaim, Star Health, HDFC Ergo, Care, CGHS, and ECHS.",
+    ],
+    landmarks: [
+      "Noida Sector 62 Electronic City Metro",
+      "Noida Sector 50 & Sector 18",
+      "Noida Sector 75–79 Residential Belt",
+      "Gaur City / Greater Noida West",
+      "Model Town Underpass (NH-9)",
+    ],
+    primaryLandmark: "Noida Sector 62 Metro Station",
+    keywords:
+      "best cardiologist in noida, cardiologist in noida, top heart specialist noida, interventional cardiologist noida sector 62, angioplasty in noida, dr manish aggarwal noida",
+    cta: "Book a Noida Priority Consultation",
+    metaTitle: "Best Cardiologist in Noida | Dr. Manish Aggarwal",
+    metaDescription:
+      "Consult Dr. Manish Aggarwal, Interventional Cardiologist for Noida (8 mins from Sector 62) at Yashoda Medicity. 28+ yrs exp, 12,500+ cases, 24/7 Cath Lab. Call +91 93481 31276.",
+    reassuranceNote:
+      "24/7 emergency heart attack (STEMI) primary angioplasty triage with an average Door-to-Balloon time under 45 minutes for Noida and Greater Noida West residents.",
+    faqs: [
+      {
+        question: "Why do patients looking for a cardiologist in Noida choose Dr. Manish Aggarwal?",
+        answer:
+          "Dr. Manish Aggarwal brings 28+ years of experience, 12,500+ cardiac interventions, and European Structural Heart Fellowship training just 8 minutes from Noida Sector 62 at Yashoda Medicity, Indirapuram—offering 99% wrist-access angioplasty, TAVR, and unbiased second opinions before bypass surgery.",
+      },
+      {
+        question: "How far is Dr. Manish Aggarwal's clinic from Noida Sector 62, Sector 50, and Gaur City?",
+        answer:
+          "From Noida Sector 62 and Electronic City Metro, Yashoda Medicity is 8 minutes via the Model Town underpass. From Sector 50, Sector 76, or Gaur City (Greater Noida West), travel time is typically 12 to 15 minutes via the elevated corridor and NH-9.",
+      },
+      {
+        question: "Can I get a second opinion on an angiogram or bypass recommendation from a Noida hospital?",
+        answer:
+          "Yes. Many Noida families bring their coronary angiogram CDs and 2D Echo reports for an independent, guideline-directed review using FFR and IVUS imaging criteria before deciding on stents or open surgery.",
+      },
+      {
+        question: "Are corporate insurance, Star Health, and CGHS accepted for Noida patients?",
+        answer:
+          "Yes. Yashoda Medicity provides dedicated 60-minute cashless pre-authorization for corporate TPAs, Star Health, HDFC Ergo, Care, ICICI Lombard, CGHS, and ECHS.",
+      },
+    ],
+  },
+  {
+    slug: "delhi",
+    name: "Delhi",
+    tagline: "Delhi NCR & East Delhi Access Hub",
+    positioning: "12 Mins from East Delhi via NH-9",
+    hero: "Senior Delhi Medical Council registered interventional cardiologist 12 minutes from East & Central Delhi.",
+    intro:
+      "For patients across East Delhi, South Delhi, and Central Delhi, accessing quaternary structural heart care via the 14-lane Delhi-Meerut Expressway is faster than crossing inner-city traffic.",
+    transitTime: "12 to 18 Minutes from East Delhi via 14-Lane Delhi-Meerut Expressway (NH-9)",
+    corridor: "Signal-free Delhi-Meerut Expressway (NH-9) from Akshardham, Mayur Vihar & Anand Vihar",
+    demographicFocus:
+      "Delhi families, CGHS pensioners, senior citizens needing TAVR valve replacement, and complex multi-vessel second-opinion cases.",
+    body: [
+      "Families searching for the best cardiologist in Delhi or a trusted interventional cardiologist in Delhi rely on Dr. Manish Aggarwal (Delhi Medical Council Reg. No. 26547, 2005) for complex coronary and structural heart treatments without the long waiting queues of overburdened metro hospitals.",
+      "Connected directly to Mayur Vihar, Preet Vihar, Patparganj, Anand Vihar, and ITO/South Delhi via the signal-free 14-lane Delhi-Meerut Expressway (NH-9), Yashoda Medicity Indirapuram provides full quaternary catheterization infrastructure—including High-Definition IVUS, OCT imaging, Rotablation, Shockwave IVL, and 24/7 emergency STEMI primary angioplasty—often at 30–40% lower total hospitalization cost than South Delhi corporate chains.",
+      "Dr. Aggarwal is fellowship-trained in Structural Heart Interventions from Budapest, specializing in non-surgical TAVR / TAVI aortic valve replacement, MitraClip repair, complex Chronic Total Occlusion (CTO) recanalization, and honest pre-bypass second opinions, backed by 100% cashless CGHS, ECHS, and private TPA coverage.",
+    ],
+    landmarks: [
+      "Mayur Vihar & Akshardham NH-9 Corridor",
+      "Anand Vihar ISBT & Kaushambi Metro",
+      "Preet Vihar & Patparganj (East Delhi)",
+      "Laxmi Nagar & Karkardooma",
+      "South Delhi via DND / NH-9 Expressway",
+    ],
+    primaryLandmark: "Anand Vihar, East Delhi",
+    keywords:
+      "best cardiologist in delhi, cardiologist in delhi, interventional cardiologist delhi, top heart specialist east delhi, tavr doctor delhi, dr manish aggarwal delhi",
+    cta: "Schedule a Delhi Patient Consultation",
+    metaTitle: "Best Cardiologist in Delhi | Dr. Manish Aggarwal",
+    metaDescription:
+      "Consult Dr. Manish Aggarwal (DMC Reg 26547), Cardiologist for Delhi via 12-min signal-free NH-9 expressway at Yashoda Medicity. 28+ yrs exp, TAVR, Complex Angioplasty & CGHS.",
+    reassuranceNote:
+      "Direct signal-free ambulance and private transit along the 14-lane Delhi-Meerut Expressway (NH-9) with transparent NPPA stent pricing and full CGHS/ECHS empanelment.",
+    faqs: [
+      {
+        question: "How quickly can Delhi patients reach Dr. Manish Aggarwal's cardiac center?",
+        answer:
+          "From East Delhi neighborhoods (Mayur Vihar, Preet Vihar, Patparganj, Anand Vihar), the 14-lane signal-free Delhi-Meerut Expressway brings patients to Yashoda Medicity in 12 to 15 minutes. From South or Central Delhi via Akshardham / DND, transit takes 20 to 25 minutes.",
+      },
+      {
+        question: "Is Dr. Manish Aggarwal registered with the Delhi Medical Council?",
+        answer:
+          "Yes. Dr. Manish Aggarwal holds Delhi Medical Council Registration No. 26547 (issued 2005), alongside MBBS, MD, DNB (Cardiology), FESC credentials and a European Structural Heart Fellowship from Budapest.",
+      },
+      {
+        question: "Why do Delhi patients visit Indirapuram instead of South Delhi corporate hospitals for angioplasty or TAVR?",
+        answer:
+          "Patients receive identical US FDA / European heart hardware, 24/7 hybrid cath labs with IVUS & OCT, and direct access to a Department Director with 12,500+ procedures—typically with faster OPD scheduling and lower room/hospitalization charges than South Delhi chains.",
+      },
+      {
+        question: "Does the clinic support Delhi CGHS, ECHS, and private cashless mediclaim?",
+        answer:
+          "Yes. Complete cashless support is available for CGHS beneficiaries, ECHS defense families, and all major private TPAs including Star Health, HDFC Ergo, Care, and ICICI Lombard.",
+      },
+    ],
+  },
+  {
     slug: "indirapuram",
     name: "Indirapuram",
     tagline: "The Central Cardiac Hub",

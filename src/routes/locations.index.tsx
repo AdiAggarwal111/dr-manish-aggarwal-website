@@ -6,11 +6,29 @@ import { PageHeroHeader } from "@/components/page-hero-header";
 import { AppointmentSection } from "@/components/appointment-form";
 
 const pageTitle = `Cardiology Clinic Locations | ${siteConfig.name}`;
-const pageDescription = `Interventional cardiology care across 25 locations in Indirapuram, Noida & Delhi NCR with 24/7 emergency heart care at Yashoda Medicity.`;
+const pageDescription = `Interventional cardiology care across Delhi, Noida, Ghaziabad & 27 Delhi NCR locations with 24/7 emergency heart care at Yashoda Medicity.`;
 const pageUrl = `${siteConfig.siteUrl}/locations`;
 
-// Group the 25 micro-markets into clear geographic clusters
+// Group the micro-markets into clear geographic clusters
 const ZONES = [
+  {
+    name: "Noida & Greater Noida West",
+    description:
+      "Direct connectivity via Model Town underpass, Electronic City corridor, and FNG expressway.",
+    slugs: [
+      "noida",
+      "noida-sector-62",
+      "noida-sectors-121-122",
+      "noida-sector-50",
+      "noida-sector-18",
+      "greater-noida-west",
+    ],
+  },
+  {
+    name: "Delhi & Transit Hubs",
+    description: "Fast 12 to 18-minute signal-free access via the 14-lane Delhi-Meerut Expressway.",
+    slugs: ["delhi", "mayur-vihar", "patparganj", "anand-vihar", "preet-vihar", "shahdara"],
+  },
   {
     name: "Indirapuram & Ghaziabad Arterials",
     description:
@@ -25,23 +43,6 @@ const ZONES = [
       "mohan-nagar",
       "vasundhara-extension",
     ],
-  },
-  {
-    name: "Noida & Greater Noida West",
-    description:
-      "Direct connectivity via Model Town underpass, Electronic City corridor, and FNG expressway.",
-    slugs: [
-      "noida-sector-62",
-      "noida-sectors-121-122",
-      "noida-sector-50",
-      "noida-sector-18",
-      "greater-noida-west",
-    ],
-  },
-  {
-    name: "East Delhi & Transit Hubs",
-    description: "Fast 12 to 18-minute signal-free access via the 14-lane Delhi-Meerut Expressway.",
-    slugs: ["mayur-vihar", "patparganj", "anand-vihar", "preet-vihar", "shahdara"],
   },
   {
     name: "Western UP & Expressway Corridors",
@@ -139,11 +140,11 @@ function LocationsDirectoryPage() {
           <PageHeroHeader
             title="Regional Coverage &amp; Neighborhood Hubs"
             subtitle={`Direct Access to European-Standard Cardiology · ${siteConfig.hospital}`}
-            description="Explore transit times, signal-free expressway corridors, and hyper-localized cardiac care options across 25 residential and commercial micro-markets in Delhi NCR."
+            description={`Explore transit times, signal-free expressway corridors, and hyper-localized cardiac care options across ${locations.length} residential and commercial hubs in Noida, Delhi, and Ghaziabad.`}
             badges={
               <>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3.5 py-1.5 text-xs font-semibold text-primary">
-                  <MapPin className="h-3.5 w-3.5" /> 25 Regional Coverage Zones
+                  <MapPin className="h-3.5 w-3.5" /> {locations.length} Regional Coverage Zones
                 </span>
                 <a
                   href={siteConfig.hospitalUrl}

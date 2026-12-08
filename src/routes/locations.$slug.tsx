@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import {
   Award,
   Clock,
@@ -45,19 +45,105 @@ const LOCAL_PROCEDURES = [
   },
 ] as const;
 
+const LOCATION_SLUG_REDIRECTS: Record<string, string> = {
+  "best-cardiologist-in-noida": "noida",
+  "cardiologist-in-noida": "noida",
+  "best-cardiologist-noida": "noida",
+  "best-cardiologist-in-delhi": "delhi",
+  "cardiologist-in-delhi": "delhi",
+  "best-cardiologist-delhi": "delhi",
+};
+
+const CITY_PROCEDURE_MAP: Record<string, { slug: string; title: string; desc: string; badge: string }[]> = {
+  noida: [
+    {
+      slug: "angioplasty-in-noida",
+      title: "Angioplasty in Noida",
+      desc: "99% transradial wrist-access stenting & 24/7 emergency Primary PCI just 8 mins from Noida Sec 62.",
+      badge: "Wrist Stenting",
+    },
+    {
+      slug: "angiography-in-noida",
+      title: "Angiography in Noida",
+      desc: "15-minute pinhole wrist angiogram with same-day discharge in 2–4 hours and digital CD report.",
+      badge: "Daycare CAG",
+    },
+    {
+      slug: "tavr-in-noida",
+      title: "TAVI / TAVR in Noida",
+      desc: "Non-surgical aortic valve replacement without opening the chest bone. 48-hour recovery for seniors.",
+      badge: "No Open Surgery",
+    },
+    {
+      slug: "pacemaker-in-noida",
+      title: "Pacemaker in Noida",
+      desc: "Dual-chamber, MRI-safe, and Leadless Micra pacemakers for heart block & bradycardia care.",
+      badge: "Rhythm Care",
+    },
+  ],
+  delhi: [
+    {
+      slug: "angioplasty-in-delhi",
+      title: "Angioplasty in Delhi",
+      desc: "Transradial pinhole stenting & Rotablation 12 mins from East Delhi via signal-free NH-9 expressway.",
+      badge: "Wrist Stenting",
+    },
+    {
+      slug: "angiography-in-delhi",
+      title: "Angiography in Delhi",
+      desc: "Same-day radial angiography with zero sandbag bed rest and 100% CGHS & TPA support.",
+      badge: "Daycare CAG",
+    },
+    {
+      slug: "tavr-in-delhi",
+      title: "TAVI / TAVR in Delhi",
+      desc: "European fellowship-trained percutaneous valve replacement without open-heart sternotomy.",
+      badge: "No Open Surgery",
+    },
+    {
+      slug: "pacemaker-in-delhi",
+      title: "Pacemaker in Delhi",
+      desc: "MRI-conditional, CRT-D, and capsule Leadless Pacemaker implantation with 24/7 telemetry.",
+      badge: "Rhythm Care",
+    },
+  ],
+};
+
 export const Route = createFileRoute("/locations/$slug")({
+  beforeLoad: ({ params }) => {
+    if (
+      params.slug === "ghaziabad" ||
+      params.slug === "best-cardiologist-in-ghaziabad" ||
+      params.slug === "cardiologist-in-ghaziabad"
+    ) {
+      throw redirect({
+        to: "/",
+        statusCode: 301,
+      });
+    }
+    const targetSlug = LOCATION_SLUG_REDIRECTS[params.slug];
+    if (targetSlug) {
+      throw redirect({
+        to: "/locations/$slug",
+        params: { slug: targetSlug },
+        statusCode: 301,
+      });
+    }
+  },
   loader: ({ params }) => {
     const loc = locations.find((l) => l.slug === params.slug);
     if (!loc) throw notFound();
     return { loc };
   },
-  head: ({ loaderData }) => {
-    const l = loaderData?.loc;
+  head: ({ loaderData, params }) => {
+    const l = loaderData?.loc || locations.find((item) => item.slug === params?.slug);
     if (!l) return { meta: [{ title: `Location | ${siteConfig.name}` }] };
     const rawName = l.name.includes("/") ? l.name.split("/")[0].trim() : l.name;
     const cleanName = rawName.replace("Sectors ", "Sec ").replace("Extension", "Ext");
-    const title = `Best Cardiologist in ${cleanName} · Dr. Manish Aggarwal`;
-    const rawDesc = `Best Cardiologist for ${cleanName} · Dr. Manish Aggarwal, Director at Yashoda Medicity. 28+ yrs exp, 400+ reviews. 24/7 Helpline: +91 93481 31276.`;
+    const title = l.metaTitle || `Best Cardiologist in ${cleanName} | ${siteConfig.name}`;
+    const rawDesc =
+      l.metaDescription ||
+      `Best Cardiologist for ${cleanName} · Dr. Manish Aggarwal, Director at Yashoda Medicity. 28+ yrs exp, 400+ reviews. 24/7 Helpline: +91 93481 31276.`;
     const description =
       rawDesc.length > 155 ? rawDesc.slice(0, 152).replace(/\s+\S*$/, "") + "..." : rawDesc;
     const url = `${siteConfig.siteUrl}/locations/${l.slug}`;
@@ -249,7 +335,7 @@ function LocationPage() {
               to: "/locations",
               label: "All Locations",
             }}
-            title={`Cardiology in ${loc.name}`}
+            title={`Best Cardiologist in ${loc.name}`}
             subtitle={`${loc.positioning} · ${siteConfig.hospital}`}
             description={loc.hero}
             badges={
@@ -470,7 +556,7 @@ function LocationPage() {
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {LOCAL_PROCEDURES.map((proc) => (
+            {(CITY_PROCEDURE_MAP[loc.slug] ?? LOCAL_PROCEDURES).map((proc) => (
               <Link
                 key={proc.slug}
                 to="/procedures/$slug"
